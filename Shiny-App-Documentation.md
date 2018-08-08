@@ -1,3 +1,7 @@
+# Video Walkthrough
+
+A 15 minute video documenting the various options of the UI and how to use them is available [here](https://www.youtube.com/watch?v=YVPcLLs9zxc&t=08s).
+
 # Explanation of Output
 
 There are two results that come out of the Shiny analysis. The first is the incidence estimates, and the second is the bootstrap results.
